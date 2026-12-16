@@ -11,7 +11,7 @@
       href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700;800;900&family=Newsreader:opsz,wght@6..72,500;6..72,650&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=20261105-sketch-labels-grey" />
+    <link rel="stylesheet" href="styles.css?v=20261216-sketch-colour-1" />
   </head>
   <body class="archive-page sketch-book-page sketch-book-all-page">
     <svg width="0" height="0" aria-hidden="true" focusable="false">
@@ -21,6 +21,17 @@
           <feFuncA type="discrete" tableValues="0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 1 1" />
         </feComponentTransfer>
         <feComposite in="keyed" in2="SourceGraphic" operator="in" />
+      </filter>
+      <filter id="sketch-14-paper" color-interpolation-filters="sRGB">
+        <!-- Keep dark strokes and red washes opaque while masking pale neutral paper. -->
+        <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  4 -12 0 0 6.5" />
+      </filter>
+      <filter id="sketch-15-blue" color-interpolation-filters="sRGB">
+        <feColorMatrix type="matrix" values="
+          1.68 0 -0.6 0 -0.08
+          0.19 1.19 -0.30 0 -0.08
+          0 0 1.06 0 -0.06
+          0 0 0 1 0" />
       </filter>
     </svg>
     <header class="site-header is-scrolled">
@@ -119,6 +130,18 @@
             <img src="assets/sketch-13-v3.png" alt="Black ink figure drawing centered on a white sheet" width="1154" height="1363" loading="lazy" />
           </span>
           <h2>sketch 013</h2>
+        </article>
+        <article class="studio-artwork mark-fourteen">
+          <span class="studio-piece">
+            <img src="assets/sketch-14.jpg" alt="Red figure with outstretched arms and a face turned to the left" width="2060" height="2529" loading="lazy" />
+          </span>
+          <h2>sketch 014</h2>
+        </article>
+        <article class="studio-artwork mark-fifteen">
+          <span class="studio-piece">
+            <img src="assets/sketch-15.jpg" alt="Seated figure in pale blue and black, leaning back with bent knees" width="983" height="1292" loading="lazy" />
+          </span>
+          <h2>sketch 015</h2>
         </article>
       </section>
     </main>

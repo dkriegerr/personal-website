@@ -1711,6 +1711,24 @@ body {
   background: #fff;
 }
 
+.sketch-book-page .mark-fourteen .studio-piece img {
+  position: absolute;
+  top: -1px;
+  height: auto;
+  filter: url("#sketch-14-paper") contrast(1.22) brightness(0.91);
+  /* Exclude the scan edge and bottom-right signature, keeping both paint drips. */
+  clip-path: polygon(12% 0, 80% 0, 100% 38%, 100% 79%, 81% 79%,
+    81% 82.5%, 67% 82.5%, 67% 94%, 0 94%, 0 31%, 12% 31%);
+}
+
+.sketch-book-page .mark-fifteen .studio-piece img {
+  position: absolute;
+  top: -8.25%;
+  filter: url("#sketch-15-blue");
+  height: auto;
+  object-fit: contain;
+}
+
 .sketch-book-page .mark-ten .studio-piece img {
   object-fit: contain;
   object-position: center center;
@@ -1734,6 +1752,8 @@ body {
   object-position: center center;
 }
 
+.sketch-book-page .mark-fourteen .studio-piece,
+.sketch-book-page .mark-fifteen .studio-piece,
 .sketch-book-page .mark-thirteen .studio-piece {
   aspect-ratio: 1 / 1.18;
   background: #fff;

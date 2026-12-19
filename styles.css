@@ -1501,18 +1501,24 @@ body {
   width: 100%;
 }
 
-.studio-archive-page .mark-two .studio-piece {
+.studio-archive-page .mark-two .studio-piece,
+.studio-archive-page .mark-four .studio-piece {
   aspect-ratio: 2340 / 2307;
   border: 0;
 }
 
-.studio-archive-page .mark-two .studio-piece img {
+.studio-archive-page .mark-two .studio-piece img,
+.studio-archive-page .mark-four .studio-piece img {
   height: 100%;
   object-fit: cover;
   object-position: center center;
   transform: scale(1.006);
   transform-origin: center center;
   width: 100%;
+}
+
+.studio-archive-page .mark-four .studio-piece img {
+  filter: brightness(1.14) sepia(0.12) saturate(1.19) contrast(1.05);
 }
 
 .studio-archive-page .mark-three .studio-piece {

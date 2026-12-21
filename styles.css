@@ -1534,12 +1534,12 @@ body {
   width: 100%;
 }
 
-/* Prevent a white subpixel seam while the first-view artworks are painted. */
-.studio-archive-page.sketch-book-viewer-page .studio-piece {
+/* Match the page behind fractional image edges in both archive views. */
+.studio-archive-page .studio-artwork .studio-piece {
   background: #000;
 }
 
-.studio-archive-page.sketch-book-viewer-page .studio-piece img {
+.studio-archive-page .studio-artwork .studio-piece img {
   height: calc(100% + 2px);
   inset: -1px;
   max-width: none;
@@ -1780,22 +1780,6 @@ body {
   transform-origin: center center;
 }
 
-.sketch-book-page .studio-artwork h2 {
-  color: #d0d0d0 !important;
-  filter: none;
-  font-feature-settings: "tnum" 1;
-  font-size: 0.86rem;
-  font-weight: 900;
-  font-variant-numeric: tabular-nums;
-  letter-spacing: 0.1em;
-  mix-blend-mode: normal;
-  opacity: 1;
-  position: relative;
-  text-shadow: none;
-  -webkit-font-smoothing: none;
-  -webkit-text-stroke: 0;
-  -webkit-text-fill-color: #d0d0d0;
-}
 
 .sketch-book-viewer-page {
   overflow: hidden;

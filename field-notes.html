@@ -36,36 +36,40 @@
       <section class="sketch-carousel" aria-label="random pieces">
         <article class="studio-artwork sketch-slide mark-one">
           <span class="studio-piece">
-            <img src="assets/random-01.png" alt="Random 01 artwork" />
+            <img fetchpriority="high" src="assets/webp/random-01.webp" alt="Random 01 artwork" />
           </span>
           <h2>US SMOKING</h2>
         </article>
         <article class="studio-artwork sketch-slide mark-two">
           <span class="studio-piece">
-            <img src="assets/random-02.png" alt="Random 02 artwork" />
+            <img fetchpriority="low" src="assets/webp/random-02.webp" alt="Random 02 artwork" />
           </span>
           <h2>HANDS PT.1</h2>
         </article>
         <article class="studio-artwork sketch-slide mark-three">
           <span class="studio-piece">
-            <img src="assets/random-03-balanced.png" alt="Random 03 artwork" />
+            <img style="display:none" data-src="assets/webp/random-03-balanced.webp" alt="Random 03 artwork" />
+            <noscript><img src="assets/webp/random-03-balanced.webp" alt="Random 03 artwork" /></noscript>
           </span>
           <h2>HANDS PT.2</h2>
         </article>
         <article class="studio-artwork sketch-slide mark-four">
           <span class="studio-piece">
-            <img src="assets/random-04-balanced.png" alt="Random 04 artwork" />
+            <img style="display:none" data-src="assets/webp/random-04-balanced.webp" alt="Random 04 artwork" />
+            <noscript><img src="assets/webp/random-04-balanced.webp" alt="Random 04 artwork" /></noscript>
           </span>
           <h2>HANDS PT.3</h2>
         </article>
         <article class="studio-artwork sketch-slide mark-noname-one">
           <span class="studio-piece">
-            <img src="assets/random-noname-1-final.jpg" alt="PART ONE?... artwork" width="2775" height="2109" />
+            <img style="display:none" data-src="assets/webp/random-noname-1-final.webp" alt="PART ONE?... artwork" width="2775" height="2109" />
+            <noscript><img src="assets/webp/random-noname-1-final.webp" alt="PART ONE?... artwork" width="2775" height="2109" /></noscript>
           </span>
           <h2>PART ONE?...</h2>
         </article>
       </section>
     </main>
+    <script src="artwork-loader.js"></script>
     <script src="artwork-lock.js"></script>
   </body>
 </html>

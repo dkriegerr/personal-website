@@ -1735,6 +1735,14 @@ body {
   object-fit: contain;
 }
 
+.sketch-book-page .mark-sixteen .studio-piece img {
+  object-position: left bottom;
+  transform: translateX(0.5%) scale(1.08);
+  transform-origin: center bottom;
+  filter: grayscale(1) contrast(1.18) brightness(1.035);
+  clip-path: polygon(0 0, 100% 0, 100% 90%, 85% 90%, 85% 100%, 0 100%);
+}
+
 .sketch-book-page .mark-ten .studio-piece img {
   object-fit: contain;
   object-position: center center;

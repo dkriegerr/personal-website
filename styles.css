@@ -1727,15 +1727,6 @@ body {
     81% 82.5%, 67% 82.5%, 67% 94%, 0 94%, 0 31%, 12% 31%);
 }
 
-.sketch-book-page .mark-fifteen .studio-piece img {
-  position: absolute;
-  top: -8.25%;
-  filter: url("#sketch-15-blue");
-  height: auto;
-  object-fit: contain;
-}
-
-
 .sketch-book-page .mark-ten .studio-piece img {
   object-fit: contain;
   object-position: center center;

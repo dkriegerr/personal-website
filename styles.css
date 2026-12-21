@@ -1735,18 +1735,6 @@ body {
   object-fit: contain;
 }
 
-.sketch-book-page .mark-sixteen .studio-piece img {
-  object-position: left bottom;
-  position: absolute;
-  bottom: 0;
-  left: -1.5%;
-  width: 103%;
-  /* Fade only blank paper before the initials, with no hard interior edge. */
-  -webkit-mask-image: linear-gradient(to right, black 82%, transparent 92%);
-  mask-image: linear-gradient(to right, black 82%, transparent 92%);
-  height: 104%;
-  filter: grayscale(1) contrast(1.18) brightness(1.035);
-}
 
 .sketch-book-page .mark-ten .studio-piece img {
   object-fit: contain;

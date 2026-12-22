@@ -1563,9 +1563,9 @@ body {
 .studio-archive-fixed-page .archive-main {
   box-sizing: border-box;
   height: 100svh;
-  overflow: hidden;
+  overflow-x: hidden;
+  overflow-y: auto;
   padding-bottom: 24px;
-  padding-top: 112px;
 }
 
 .field-notes-page.studio-archive-fixed-page .archive-main {
